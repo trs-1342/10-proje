@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../css/index.css">
+  <link rel="stylesheet" href="../../main.css">
+  <link rel="shortcut icon" href="../img/favicon.ico" type="image/x-icon">
+  <title>2 Çevre Hesaplama Aracı</title>
+</head>
+
+<body>
+  <div class="root">
+    <div class="main" style="
+          border: 3px solid #eeeeee;
+          display: inline-block;
+          border-radius: 15px;
+        ">
+      <span class="baslik">
+        <p><b>2 Çevre Hesaplama Aracı</b></p>
+      </span>
+      <table id="tablo">
+        <tr>
+          <td>
+            <p>
+              <i style="font-weight: lighter; color: red"><b>*</b></i>
+              Doldurulması zorunlu alanlar
+            </p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <h3><b></b><i style="font-weight: lighter; color: red">*</i> Şekil:</b> </h3>
+          </td>
+          <td>
+            <select id="sekilSecim">
+              <option value="kare">Dikdörtgen (veya Kare)</option>
+              <option value="ucgen">Üçgen</option>
+              <option value="daire">Daire (Çember)</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <h3><b></b><i style="font-weight: lighter; color: red">*</i> Taban (a):</b></h3>
+          </td>
+          <td>
+            <input type="text" name="taban" class="verial" id="tabana" /> cm (Örn. 75,5)
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <h3><b></b><i style="font-weight: lighter; color: red">*</i> Yükseklik (h):</b></h3>
+          </td>
+          <td>
+            <input type="text" name="yukseklik" class="verial" id="yukseklikh" /> cm (Örn. 50,45)
+          </td>
+        <tr>
+          <td><input type="button" value="Hesapla" class="btns" id="btn1" onclick="hesaplaCevre()" /></td>
+          <td><input type="button" value="Sıfırla" class="btns" id="btn2" onclick="sifirla()"/></td>
+        </tr>
+        </tr>
+      </table>
+    </div>
+  </div>
+  <script src="../js/index.js"></script>
+</body>
+
+</html>

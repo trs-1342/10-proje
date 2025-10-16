@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../css/index.css">
+  <link rel="stylesheet" href="../../main.css">
+  <link rel="shortcut icon" href="../img/favicon.ico" type="image/x-icon">
+  <title>5 İnç hesaplama aracı</title>
+</head>
+
+<body>
+  <div class="root">
+    <div class="main" style="
+          border: 3px solid #eeeeee;
+          display: inline-block;
+          border-radius: 15px;
+        ">
+      <span class="baslik">
+        <p><b>5 İnç hesaplama aracı</b></p>
+      </span>
+      <table id="tablo">
+        <tr>
+          <td>
+            <p>
+              <i style="font-weight: lighter; color: red"><b>*</b></i>
+              Doldurulması zorunlu alanlar
+            </p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <h3><b></b><i style="font-weight: lighter; color: red">*</i> İşlem:</b> </h3>
+          </td>
+          <td>
+            <input type="radio" name="ic" id="inctocm"> İnç kaç cm <br>
+            <input type="radio" name="ic" id="cmtoinc"> Cm kaç inç
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <h3><b></b><i style="font-weight: lighter; color: red">*</i> Uzunluk :</b></h3>
+          </td>
+          <td>
+            <input type="text" name="inccm" class="verial" id="inccm" /> inç <br>
+            (Örn. 1146,50 veya 1146,50 3/4)
+          </td>
+        </tr>
+        <tr>
+          <td><input type="button" value="Hesapla" class="btns" id="btn1" onclick="hesaplaCevre()" /></td>
+          <td><input type="button" value="Sıfırla" class="btns" id="btn2" onclick="sifirla()"/></td>
+        </tr>
+      </table>
+    </div>
+  </div>
+  <script src="../js/index.js"></script>
+</body>
+
+</html>

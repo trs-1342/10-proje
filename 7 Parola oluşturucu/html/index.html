@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/index.css" />
+    <link rel="stylesheet" href="../../main.css" />
+    <link rel="shortcut icon" href="../img/favicon.ico" type="image/x-icon" />
+    <title>7 Parola oluşturucu</title>
+  </head>
+
+  <body>
+    <div class="root">
+      <div
+        class="main"
+        style="
+          border: 3px solid #bbbbbb;
+          display: inline-block;
+          border-radius: 15px;
+        "
+      >
+        <span class="baslik">
+          <p><b>7 Parola oluşturucu</b></p>
+        </span>
+        <table id="tablo">
+          <tr>
+            <td>
+              <h3><b>Parolalar:</b></h3>
+            </td>
+          </tr>
+          <tr>
+            <td style="width: 100px; height: 100px">
+              <p id="pass"></p>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <input
+                type="button"
+                value="Hesapla"
+                class="btns"
+                id="btn1"
+                onclick="passCreater()"
+              />
+            </td>
+            <td>
+              <input
+                type="button"
+                value="Sıfırla"
+                class="btns"
+                id="btn2"
+                onclick="sifirla()"
+              />
+            </td>
+          </tr>
+        </table>
+      </div>
+    </div>
+    <script src="../js/index.js"></script>
+  </body>
+</html>

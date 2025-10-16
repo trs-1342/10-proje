@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../../main.css">
+    <link rel="shortcut icon" href="../img/favicon.ico" type="image/x-icon">
+    <title>8 Taban dönüşüm hesaplama aracı</title>
+</head>
+
+<body>
+    <div class="root">
+        <div class="main" style="
+          border: 3px solid #eeeeee;
+          display: inline-block;
+          border-radius: 15px;
+        ">
+            <span class="baslik">
+                <p><b>8 Taban dönüşüm hesaplama aracı</b></p>
+            </span>
+            <table id="tablo">
+                <tr>
+                    <td>
+                        <p>
+                            <i style="font-weight: lighter; color: red"><b>*</b></i>
+                            Doldurulması zorunlu alanlar
+                        </p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <h3><b></b><i style="font-weight: lighter; color: red">*</i> Sayı:</b></h3>
+                    </td>
+                    <td>
+                        <input type="text" name="sayi1" id="sayi1" style="
+                                width: 130px;
+                                height: 30px;
+                                ">
+                        <br>
+                        Örn. 18a6d3e
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <h3><b></b><i style="font-weight: lighter; color: red">*</i> Sayının Tabanı:</b></h3> <br>
+                        <select name="eskiTabanSecenekler" id="eskiTabanSecenekler" style="width: 270px; height: 50px; margin-left: 40px; margin-top: -20px; font-size: 22px; border-radius: 0px;">
+                            <option value="10">10 (Onlu, Decimal)</option>
+                            <option value="16">16 (Hexadecimal)</option>
+                            <option value="8">8 (Octal)</option>
+                            <option value="2">2 (Binary)</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <h3><b></b><i style="font-weight: lighter; color: red">*</i> Yeni Taban:</b></h3> <br>
+                        <select name="yeniTabanSecenekler" id="yeniTabanSecenekler" style="width: 270px; height: 50px; margin-left: 40px; margin-top: -20px; font-size: 22px; border-radius: 0px; margin-bottom: 30px;">
+                            <option value="2">2 (Binary)</option>
+                            <option value="8">8 (Octal)</option>
+                            <option value="10">10 (Onlu, Decimal)</option>
+                            <option value="16">16 (Hexadecimal)</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><input type="button" value="Hesapla" class="btns" id="btn1" onclick="tabandnsmHesaplama()" /></td>
+                    <td><input type="button" value="Sıfırla" class="btns" id="btn2" onclick="sifirla()" /></td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <h3><b>Sonuç:</b></h3>
+                        <p id="pass"></p>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <script src="../js/index.js"></script>
+</body>
+
+</html>
